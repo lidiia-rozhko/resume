@@ -452,3 +452,131 @@ a {
   scrollbar-width: thin;
   scrollbar-color: var(--photo-color1) rgba(255, 255, 255, 0.1);
 }
+
+/* ------------------------------- MOBILE ------------------------------- */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    box-shadow: none;
+  }
+
+  /* дві колонки -> одна */
+  .resume__columns {
+    flex-direction: column;
+  }
+
+  /* банер з прізвищем був absolute — на мобільному замінюємо його
+     синім блоком навколо імені та посади */
+  .info-surname {
+    display: none;
+  }
+
+  .language_list {
+    z-index: 20;
+  }
+
+  /* ---------- ліва колонка (контакти) ---------- */
+  .resume__contact {
+    width: 100%;
+    padding: 56px 20px 24px;
+  }
+
+  .resume__photo {
+    width: 200px;
+    max-width: 100%;
+  }
+
+  .resume-decorate-title {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .resume-contact {
+    word-break: break-word;
+  }
+
+  /* ---------- права колонка (інфо) ---------- */
+  .resume__info {
+    padding: 24px 16px 24px;
+  }
+
+  .resume-main__title,
+  .resume-info__position {
+    background-color: var(--photo-color1);
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .resume-main__title {
+    margin-top: -24px;
+    padding-top: 24px;
+    font-size: 26px;
+    text-shadow: none;
+  }
+
+  .resume-info__position {
+    margin-top: 0;
+    margin-bottom: 8px;
+    padding-top: 8px;
+    padding-bottom: 20px;
+  }
+
+  .info-decorate-title,
+  .info-decorate-ed {
+    width: 100%;
+    max-width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .portfolio-link {
+    display: inline-block;
+    padding: 6px 0; /* зручніше тапати */
+  }
+
+  .university-title {
+    font-size: 15px;
+  }
+
+  /* ---------- досвід: картки в одну колонку ---------- */
+  .flex-element {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  /* на тачскрінах немає hover — показуємо опис одразу */
+  .card-img {
+    height: auto;
+    overflow: visible;
+  }
+
+  .card-action-title {
+    position: static;
+    transform: none;
+    height: auto;
+    overflow: visible;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+}
+
+/* дуже вузькі екрани */
+@media (max-width: 380px) {
+  .resume-main__title {
+    font-size: 22px;
+  }
+
+  .resume-contact_text,
+  .resume_text,
+  .resume-contact {
+    font-size: 15px;
+  }
+}
