@@ -17,347 +17,335 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="./css/styles.css" />
-    <title>Resume</title>
+    <script src="./js/script.js" defer></script>
+    <title>Лідія Рожко — Резюме</title>
   </head>
-  <body class="container">
-    <main>
-      <div class="resume">
-        <div class="language">
-          <ul class="language_list">
-            <li class="language_item curent">
-              <a rel="stylesheet" href="" class="language_link curent_link"
-                >укр</a
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+    <div class="page">
+      <aside class="side">
+        <nav class="lang" aria-label="Language">
+          <a href="./index.html" lang="uk" aria-current="page">укр</a>
+          <a href="./resume.html" lang="en">en</a>
+        </nav>
+        <div class="photo">
+          <img
+            src="./images/resume_photo.jpg"
+            alt="Фото: Лідія Рожко"
+            width="220"
+            height="220"
+          />
+        </div>
+        <ul class="contacts">
+          <li>
+            <a class="contact" href="tel:+380937868519">
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-tel"></use></svg
+              ></span>
+              <span>+38 (093) 786-85-19</span></a
+            >
+          </li>
+          <li>
+            <a class="contact" href="mailto:lidia_01@ukr.net">
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-email"></use></svg
+              ></span>
+              <span>lidia_01@ukr.net</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="contact"
+              href="https://maps.app.goo.gl/wjjJRcW7eADKbt6P9"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-location"></use></svg
+              ></span>
+              <span>Київ, Україна</span></a
+            >
+          </li>
+        </ul>
+        <h2 class="side__title">Професійні навички</h2>
+        <ul class="chips">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>SASS/SCSS</li>
+          <li>JavaScript із використанням AI</li>
+          <li>Python із використанням AI</li>
+          <li>PyCharm</li>
+          <li>Адаптивна та кросбраузерна верстка</li>
+          <li>Робота з макетами у Figma</li>
+          <li>Photoshop, Photopea</li>
+          <li>Git та GitHub</li>
+          <li>Screaming Frog SEO Spider</li>
+          <li>FileZilla</li>
+          <li>Робота з Archivarix CMS та відновлення сайтів</li>
+        </ul>
+        <h2 class="side__title">Мови</h2>
+        <ul class="langs">
+          <li>Українська - вільно</li>
+          <li>Англійська - Intermediate</li>
+        </ul>
+      </aside>
+
+      <main class="main">
+        <header class="hero">
+          <h1><span>ЛІДІЯ</span> <span>РОЖКО</span></h1>
+          <p class="hero__role" data-type>
+            HTML-верстальник, Front-end програміст
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#projects">Дивитися проєкти</a>
+            <a class="btn" href="mailto:lidia_01@ukr.net">Зв'язатися</a>
+            <button class="btn" type="button" data-print>Зберегти PDF</button>
+          </div>
+        </header>
+        <div class="marquee" aria-hidden="true">
+          <div>
+            <span>HTML5</span><span>CSS3</span><span>SCSS</span
+            ><span>JavaScript</span><span>Python</span><span>Git</span
+            ><span>Figma</span><span>SEO</span><span>Archivarix CMS</span
+            ><span>HTML5</span><span>CSS3</span><span>SCSS</span
+            ><span>JavaScript</span><span>Python</span><span>Git</span
+            ><span>Figma</span><span>SEO</span><span>Archivarix CMS</span>
+          </div>
+        </div>
+
+        <section class="reveal">
+          <h2 class="title">Про мене</h2>
+          <p class="about">
+            Маю досвід роботи з вебпроєктами та контентом. Володію навичками
+            HTML, CSS, JavaScript і Python, впевнено працюю з Google Таблицями,
+            маю базові навички Photoshop, Photopea та Figma. Використовую
+            AI-інструменти (ChatGPT, Claude, Gemini) для пошуку й аналізу
+            інформації, роботи з текстами та оптимізації робочих процесів.
+            Уважна до деталей, відповідальна та ініціативна. Вмію самостійно
+            знаходити необхідну інформацію, розбиратися в нових процесах,
+            аналізувати завдання та пропонувати рішення. Готова до комунікації,
+            уточнення деталей і роботи на результат.
+          </p>
+        </section>
+
+        <section id="projects">
+          <h2 class="title reveal">Портфоліо</h2>
+          <ul class="projects">
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/macb-cr-web/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">01</span>
+                <span class="project__name">Polygraph Services</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
               >
             </li>
-            <li class="language_item">
-              <a rel="stylesheet" href="./resume.html" class="language_link"
-                >en</a
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/lotoplay/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">02</span>
+                <span class="project__name">Lotoplay</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/ctrl-team/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">03</span>
+                <span class="project__name">EcoTote</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/resume/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">04</span>
+                <span class="project__name">Resume</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/simply-chocolate/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">05</span>
+                <span class="project__name">Simply Chocolate</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/webstudio_ukr/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">06</span>
+                <span class="project__name">WebStudio (Ukrainian site)</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/webstudio_en/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">07</span>
+                <span class="project__name">WebStudio (English site)</span>
+                <span class="project__go"
+                  >Відкрити <b aria-hidden="true">↗</b></span
+                ></a
               >
             </li>
           </ul>
-        </div>
-        <div class="info-surname"></div>
-        <div class="resume__columns">
-          <div class="resume__contact">
-            <a href="">
-              <img
-                src="./images/resume_photo.jpg"
-                alt="фото резюме"
-                class="resume__photo"
-                width="249"
-              />
-            </a>
-            <div class="resume-stripe" aria-hidden="true"></div>
-            <h2 class="resume-contact_title">Про мене</h2>
-            <p class="resume-contact_text">
-              Маю досвід роботи з вебпроєктами та контентом. Володію навичками
-              HTML, CSS, JavaScript і Python, впевнено працюю з Google
-              Таблицями, маю базові навички Photoshop, Photopea та Figma.
-              Використовую AI-інструменти (ChatGPT, Claude, Gemini) для пошуку й
-              аналізу інформації, роботи з текстами та оптимізації робочих
-              процесів. Уважна до деталей, відповідальна та ініціативна. Вмію
-              самостійно знаходити необхідну інформацію, розбиратися в нових
-              процесах, аналізувати завдання та пропонувати рішення. Готова до
-              комунікації, уточнення деталей і роботи на результат.
-            </p>
-            <ul class="resume-list">
-              <li class="resume-item">
-                <a href="tel:+380937868519" class="resume-link">
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-tel"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">+38 (093) 786-85-19</p>
-              </li>
-              <li class="resume-item">
-                <a href="mailto:lidia_01@ukr.net" class="resume-link">
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-email"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">lidia_01@ukr.net</p>
-              </li>
-              <li class="resume-item">
-                <a
-                  href="https://maps.app.goo.gl/wjjJRcW7eADKbt6P9"
-                  class="resume-link"
-                >
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-location"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">Київ, Україна</p>
-              </li>
-            </ul>
-            <h3 class="resume-decorate-title">Мови</h3>
-            <ul class="decorating-list">
-              <li>
-                <p class="resume_text">Українська - вільно</p>
-              </li>
-              <li>
-                <p class="resume_text">Англійська - Intermediate</p>
-              </li>
-            </ul>
-            <h3 class="resume-decorate-title">Професійні навички</h3>
-            <ul class="decorating-list">
-              <li>
-                <p class="resume_text">HTML5</p>
-              </li>
-              <li>
-                <p class="resume_text">CSS3</p>
-              </li>
-              <li>
-                <p class="resume_text">SASS/SCSS</p>
-              </li>
-              <li>
-                <p class="resume_text">JavaScript із використанням AI</p>
-              </li>
-              <li>
-                <p class="resume_text">Python із використанням AI</p>
-              </li>
-              <li>
-                <p class="resume_text">PyCharm</p>
-              </li>
-              <li>
-                <p class="resume_text">Адаптивна та кросбраузерна верстка</p>
-              </li>
-              <li>
-                <p class="resume_text">Робота з макетами у Figma</p>
-              </li>
-              <li>
-                <p class="resume_text">Photoshop, Photopea</p>
-              </li>
-              <li>
-                <p class="resume_text">Git та GitHub</p>
-              </li>
-              <li>
-                <p class="resume_text">Screaming Frog SEO Spider</p>
-              </li>
-              <li>
-                <p class="resume_text">FileZilla</p>
-              </li>
-              <li>
-                <p class="resume_text">
-                  Робота з Archivarix CMS та відновлення сайтів
+        </section>
+
+        <section>
+          <h2 class="title reveal">Досвід роботи</h2>
+          <ol class="timeline">
+            <li class="job reveal">
+              <p class="job__years">2025 - нині</p>
+              <h3 class="job__role">Фронтенд розробник</h3>
+              <p class="job__company">ТОВ «АВЕБ»</p>
+              <p class="job__text">
+                Адаптація та доопрацювання шаблонних сайтів відповідно до
+                технічних вимог. Робота з HTML, CSS, SCSS та JavaScript,
+                внесення змін у наявний код зі збереженням структури проєкту.
+                Аналіз і тестування сайтів, пошук та виправлення помилок, робота
+                з SEO за допомогою Screaming Frog. Відновлення та налаштування
+                сайтів на базі Archivarix CMS. Робота з FTP через FileZilla,
+                редагування коду в PyCharm Community Edition та використання
+                AI-інструментів для оптимізації робочих процесів. Вміння швидко
+                орієнтуватися в нових проєктах, самостійно знаходити рішення та
+                працювати з великим обсягом однотипних завдань, зберігаючи
+                уважність до деталей і якість результату.
+              </p>
+            </li>
+          </ol>
+          <details class="earlier">
+            <summary>Попередній досвід (2014–2025)</summary>
+            <ol class="timeline">
+              <li class="job reveal">
+                <p class="job__years">2022 - 2025</p>
+                <h3 class="job__role">
+                  Менеджер (координатор) клінічних досліджень
+                </h3>
+                <p class="job__company">ТОВ «МЕДИЧНИЙ ЦЕНТР "САЛЮТЕМ"»</p>
+                <p class="job__text">
+                  Досвід координації клінічних досліджень: ведення документації,
+                  взаємодія з пацієнтами та залученими сторонами, контроль
+                  процедур і препаратів відповідно до протоколу та GCP.
                 </p>
               </li>
-            </ul>
-          </div>
+              <li class="job reveal">
+                <p class="job__years">2020 - 2022</p>
+                <h3 class="job__role">
+                  Заступник начальника відділу з розвитку бізнесу
+                </h3>
+                <p class="job__company">ТОВ «СІНТ»</p>
+                <p class="job__text">
+                  Досвід у сфері тендерних закупівель: підготовка документації,
+                  участь в аукціонах, аналіз пропозицій конкурентів, підготовка
+                  скарг до АМКУ. Займалася укладанням договорів та комунікацією
+                  з клієнтами, підрядниками й постачальниками.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2019 - 2020</p>
+                <h3 class="job__role">Менеджер по роботі з клієнтами</h3>
+                <p class="job__company">ТОВ «Діавестенд комплексні рішення»</p>
+                <p class="job__text">
+                  Досвід у проведенні тендерних закупівель: підготовка
+                  документації та економічних пропозицій, участь в аукціонах,
+                  аналіз конкурентів і укладання договорів. Забезпечувала
+                  комунікацію з клієнтами й постачальниками, відвантаження
+                  товарів та оформлення первинної документації.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2017 - 2019</p>
+                <h3 class="job__role">Менеджер (управитель) зі збуту</h3>
+                <p class="job__company">ТОВ «Український папір»</p>
+                <p class="job__text">
+                  Підготовка тендерної документації та економічних пропозицій,
+                  участь в аукціонах і аналіз конкурентів. Укладання договорів,
+                  супровід відвантаження товару, підготовка документації та
+                  комунікація з клієнтами й постачальниками.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2016 - 2017</p>
+                <h3 class="job__role">Менеджер (управитель) з реклами</h3>
+                <p class="job__company">ТОВ «В.М.»</p>
+                <p class="job__text">
+                  Аналітика та проведення рекламних заходів, організація поїздок
+                  для корпоративних клієнтів, маркетинг у соцмережах.
+                  Комунікація з партнерами та контроль рекламної продукції.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2014 - 2015</p>
+                <h3 class="job__role">Маркетолог</h3>
+                <p class="job__company">ТОВ "Торгова фірма "Рудь"</p>
+                <p class="job__text">
+                  Досвід у проведенні тендерних закупівель: підготовка
+                  документації та економічних пропозицій, участь в аукціонах,
+                  аналіз конкурентів і укладання договорів. Забезпечувала
+                  комунікацію з клієнтами й постачальниками, відвантаження
+                  товарів та оформлення первинної документації.
+                </p>
+              </li>
+            </ol>
+          </details>
+        </section>
 
-          <div class="resume__info">
-            <h1 class="resume-main__title">ЛІДІЯ<br />РОЖКО</h1>
-            <p class="resume-info__position">
-              HTML-верстальник, Front-end програміст
-            </p>
-
-            <h3 class="info-decorate-title info-decorate-ed">Освіта</h3>
-            <ul>
-              <li class="education-text">
-                <h4 class="university-title">
-                  Київський Національний Університет Технологій і Дизайну
-                </h4>
-                <p>Маркетинг<br />2013-2014 (Магістр)</p>
-              </li>
-              <li class="education-text">
-                <h4 class="university-title">
-                  Київський Національний Університет Технологій і Дизайну
-                </h4>
-                <p>Маркетинг<br />2009-2013 (Бакалавр)</p>
-              </li>
-            </ul>
-
-            <h3 class="info-decorate-title">Портфоліо</h3>
-            <ul>
-              <li>
-                <a
-                  href="https://ai-generator-l0q2.onrender.com/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >AI Theme Generator</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/macb-cr-web/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Polygraph Services</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/lotoplay/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Lotoplay</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/ctrl-team/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >EcoTote</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/resume/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Resume</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/simply-chocolate/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Simply Chocolate</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/webstudio_ukr/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >WebStudio (Ukrainian site)</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/webstudio_en/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >WebStudio (English site)</a
-                >
-              </li>
-            </ul>
-
-            <!-- <h3 class="info-decorate-title">Ключові навички</h3>
-            <ul class="technical-skills">
-              <li class="technical-skills-list">
-                <p>HTML/CSS</p>
-                <img src="./images/skills_summary-78.png" alt="" />
-              </li>
-              <li class="technical-skills-list">
-                <p>Адаптивна верстка</p>
-                <img src="./images/skills_summary-81.png" alt="" />
-              </li>
-            </ul> -->
-
-            <h3 class="info-decorate-title">Досвід роботи</h3>
-            <ul class="flex-conteiner">
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «АВЕБ»<br />Фронтенд розробник<br />2025 - нині
-                  </h4>
-                  <p class="card-action-title">
-                    Адаптація та доопрацювання шаблонних сайтів відповідно до
-                    технічних вимог. Робота з HTML, CSS, SCSS та JavaScript,
-                    внесення змін у наявний код зі збереженням структури
-                    проєкту. Аналіз і тестування сайтів, пошук та виправлення
-                    помилок, робота з SEO за допомогою Screaming Frog.
-                    Відновлення та налаштування сайтів на базі Archivarix CMS.
-                    Робота з FTP через FileZilla, редагування коду в PyCharm
-                    Community Edition та використання AI-інструментів для
-                    оптимізації робочих процесів. Вміння швидко орієнтуватися в
-                    нових проєктах, самостійно знаходити рішення та працювати з
-                    великим обсягом однотипних завдань, зберігаючи уважність до
-                    деталей і якість результату.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «МЕДИЧНИЙ ЦЕНТР "САЛЮТЕМ"»<br />Менеджер (координатор)
-                    клінічних досліджень<br />2022 - 2025
-                  </h4>
-                  <p class="card-action-title">
-                    Досвід координації клінічних досліджень: ведення
-                    документації, взаємодія з пацієнтами та залученими
-                    сторонами, контроль процедур і препаратів відповідно до
-                    протоколу та GCP.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «СІНТ»<br />Заступник начальника відділу з розвитку
-                    бізнесу<br />2020 - 2022
-                  </h4>
-                  <p class="card-action-title">
-                    Досвід у сфері тендерних закупівель: підготовка
-                    документації, участь в аукціонах, аналіз пропозицій
-                    конкурентів, підготовка скарг до АМКУ. Займалася укладанням
-                    договорів та комунікацією з клієнтами, підрядниками й
-                    постачальниками.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «Діавестенд комплексні рішення»<br />Менеджер по роботі
-                    з клієнтами<br />2019 - 2020
-                  </h4>
-                  <p class="card-action-title">
-                    Досвід у проведенні тендерних закупівель: підготовка
-                    документації та економічних пропозицій, участь в аукціонах,
-                    аналіз конкурентів і укладання договорів. Забезпечувала
-                    комунікацію з клієнтами й постачальниками, відвантаження
-                    товарів та оформлення первинної документації.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «Український папір»<br />Менеджер (управитель) зі
-                    збуту<br />2017 - 2019
-                  </h4>
-                  <p class="card-action-title">
-                    Підготовка тендерної документації та економічних пропозицій,
-                    участь в аукціонах і аналіз конкурентів. Укладання
-                    договорів, супровід відвантаження товару, підготовка
-                    документації та комунікація з клієнтами й постачальниками.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ «В.М.»<br />Менеджер (управитель) з реклами<br />2016 -
-                    2017
-                  </h4>
-                  <p class="card-action-title">
-                    Аналітика та проведення рекламних заходів, організація
-                    поїздок для корпоративних клієнтів, маркетинг у соцмережах.
-                    Комунікація з партнерами та контроль рекламної продукції.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    ТОВ "Торгова фірма "Рудь"<br />Маркетолог<br />2014 - 2015
-                  </h4>
-                  <p class="card-action-title">
-                    Досвід у проведенні тендерних закупівель: підготовка
-                    документації та економічних пропозицій, участь в аукціонах,
-                    аналіз конкурентів і укладання договорів. Забезпечувала
-                    комунікацію з клієнтами й постачальниками, відвантаження
-                    товарів та оформлення первинної документації.
-                  </p>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </main>
+        <section>
+          <h2 class="title reveal">Освіта</h2>
+          <ul class="edu-list">
+            <li class="edu reveal">
+              <p class="job__years">2013-2014 (Магістр)</p>
+              <h3>Київський Національний Університет Технологій і Дизайну</h3>
+              <p>Маркетинг</p>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <a class="to-top" href="#" aria-label="Нагору">↑</a>
   </body>
 </html>

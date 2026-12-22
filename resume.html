@@ -17,353 +17,339 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="./css/styles.css" />
-    <title>Resume</title>
+    <script src="./js/script.js" defer></script>
+    <title>Lidiia Rozhko — Resume</title>
   </head>
-  <body class="container">
-    <main>
-      <div class="resume">
-        <div class="language">
-          <ul class="language_list">
-            <li class="language_item">
-              <a rel="stylesheet" href="./index.html" class="language_link"
-                >укр</a
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+    <div class="page">
+      <aside class="side">
+        <nav class="lang" aria-label="Language">
+          <a href="./index.html" lang="uk">укр</a>
+          <a href="./resume.html" lang="en" aria-current="page">en</a>
+        </nav>
+        <div class="photo">
+          <img
+            src="./images/resume_photo.jpg"
+            alt="Photo of: Lidiia Rozhko"
+            width="220"
+            height="220"
+          />
+        </div>
+        <ul class="contacts">
+          <li>
+            <a class="contact" href="tel:+380937868519">
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-tel"></use></svg
+              ></span>
+              <span>+38 (093) 786-85-19</span></a
+            >
+          </li>
+          <li>
+            <a class="contact" href="mailto:lidia_01@ukr.net">
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-email"></use></svg
+              ></span>
+              <span>lidia_01@ukr.net</span></a
+            >
+          </li>
+          <li>
+            <a
+              class="contact"
+              href="https://maps.app.goo.gl/wjjJRcW7eADKbt6P9"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="contact__icon"
+                ><svg width="18" height="18" aria-hidden="true">
+                  <use href="./images/symbol-defs.svg#icon-location"></use></svg
+              ></span>
+              <span>Kyiv, Ukraine</span></a
+            >
+          </li>
+        </ul>
+        <h2 class="side__title">Professional Skills</h2>
+        <ul class="chips">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>SASS/SCSS</li>
+          <li>JavaScript with AI assistance</li>
+          <li>Python with AI assistance</li>
+          <li>PyCharm</li>
+          <li>Responsive and cross-browser development</li>
+          <li>Working with Figma designs</li>
+          <li>Photoshop, Photopea</li>
+          <li>Git and GitHub</li>
+          <li>Screaming Frog SEO Spider</li>
+          <li>FileZilla</li>
+          <li>Archivarix CMS and website restoration</li>
+        </ul>
+        <h2 class="side__title">Languages</h2>
+        <ul class="langs">
+          <li>Ukrainian – fluent</li>
+          <li>English – Intermediate</li>
+        </ul>
+      </aside>
+
+      <main class="main">
+        <header class="hero">
+          <h1><span>LIDIIA</span> <span>ROZHKO</span></h1>
+          <p class="hero__role" data-type>
+            HTML Markup Developer, Front-end Developer
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#projects">View projects</a>
+            <a class="btn" href="mailto:lidia_01@ukr.net">Contact me</a>
+            <button class="btn" type="button" data-print>Save as PDF</button>
+          </div>
+        </header>
+        <div class="marquee" aria-hidden="true">
+          <div>
+            <span>HTML5</span><span>CSS3</span><span>SCSS</span
+            ><span>JavaScript</span><span>Python</span><span>Git</span
+            ><span>Figma</span><span>SEO</span><span>Archivarix CMS</span
+            ><span>HTML5</span><span>CSS3</span><span>SCSS</span
+            ><span>JavaScript</span><span>Python</span><span>Git</span
+            ><span>Figma</span><span>SEO</span><span>Archivarix CMS</span>
+          </div>
+        </div>
+
+        <section class="reveal">
+          <h2 class="title">About Me</h2>
+          <p class="about">
+            I have experience working with web projects, content, and SEO. I
+            have skills in HTML, CSS, JavaScript, and Python, am proficient in
+            Google Sheets, and have basic knowledge of Photoshop, Photopea, and
+            Figma. I use AI tools (ChatGPT, Claude, Gemini) for research,
+            information analysis, content creation, and workflow optimization. I
+            am detail-oriented, responsible, and proactive. I can independently
+            find relevant information, understand new processes, analyze tasks,
+            and suggest solutions. I am comfortable communicating, clarifying
+            requirements, and focusing on delivering quality results.
+          </p>
+        </section>
+
+        <section id="projects">
+          <h2 class="title reveal">Portfolio</h2>
+          <ul class="projects">
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/macb-cr-web/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">01</span>
+                <span class="project__name">Polygraph Services</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
               >
             </li>
-            <li class="language_item curent">
+            <li class="reveal">
               <a
-                rel="stylesheet"
-                href=""
-                class="language_link curent_link"
-                lang="en"
-                >en</a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/lotoplay/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">02</span>
+                <span class="project__name">Lotoplay</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/ctrl-team/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">03</span>
+                <span class="project__name">EcoTote</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/resume/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">04</span>
+                <span class="project__name">Resume</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/simply-chocolate/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">05</span>
+                <span class="project__name">Simply Chocolate</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/webstudio_ukr/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">06</span>
+                <span class="project__name">WebStudio (Ukrainian site)</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
+              >
+            </li>
+            <li class="reveal">
+              <a
+                class="project tilt"
+                href="https://lidiia-rozhko.github.io/webstudio_en/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="project__num">07</span>
+                <span class="project__name">WebStudio (English site)</span>
+                <span class="project__go"
+                  >Open <b aria-hidden="true">↗</b></span
+                ></a
               >
             </li>
           </ul>
-        </div>
-        <div class="info-surname"></div>
-        <div class="resume__columns">
-          <div class="resume__contact">
-            <a href="">
-              <img
-                src="./images/resume_photo.jpg"
-                alt="фото резюме"
-                class="resume__photo"
-                width="249"
-              />
-            </a>
-            <div class="resume-stripe" aria-hidden="true"></div>
-            <h2 class="resume-contact_title">About Me</h2>
-            <p class="resume-contact_text">
-              I have experience working with web projects, content, and SEO. I
-              have skills in HTML, CSS, JavaScript, and Python, am proficient in
-              Google Sheets, and have basic knowledge of Photoshop, Photopea,
-              and Figma. I use AI tools (ChatGPT, Claude, Gemini) for research,
-              information analysis, content creation, and workflow optimization.
-              I am detail-oriented, responsible, and proactive. I can
-              independently find relevant information, understand new processes,
-              analyze tasks, and suggest solutions. I am comfortable
-              communicating, clarifying requirements, and focusing on delivering
-              quality results.
-            </p>
-            <ul class="resume-list">
-              <li class="resume-item">
-                <a href="tel:+380937868519" class="resume-link">
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-tel"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">+38 (093) 786-85-19</p>
-              </li>
-              <li class="resume-item">
-                <a href="mailto:lidia_01@ukr.net" class="resume-link">
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-email"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">lidia_01@ukr.net</p>
-              </li>
-              <li class="resume-item">
-                <a
-                  href="https://maps.app.goo.gl/wjjJRcW7eADKbt6P9"
-                  class="resume-link"
-                >
-                  <svg width="24" height="24" class="resume-icon">
-                    <use href="./images/symbol-defs.svg#icon-location"></use>
-                  </svg>
-                </a>
-                <p class="resume-contact">Kyiv, Ukraine</p>
-              </li>
-            </ul>
-            <h3 class="resume-decorate-title">Languages</h3>
-            <ul class="decorating-list">
-              <li>
-                <p class="resume_text">Ukrainian – fluent</p>
-              </li>
-              <li>
-                <p class="resume_text">English – Intermediate</p>
-              </li>
-            </ul>
-            <h3 class="resume-decorate-title">Professional Skills</h3>
-            <ul class="decorating-list">
-              <li>
-                <p class="resume_text">HTML5</p>
-              </li>
-              <li>
-                <p class="resume_text">CSS3</p>
-              </li>
-              <li>
-                <p class="resume_text">SASS/SCSS</p>
-              </li>
-              <li>
-                <p class="resume_text">JavaScript with AI assistance</p>
-              </li>
-              <li>
-                <p class="resume_text">Python with AI assistance</p>
-              </li>
-              <li>
-                <p class="resume_text">PyCharm</p>
-              </li>
-              <li>
-                <p class="resume_text">
-                  Responsive and cross-browser development
+        </section>
+
+        <section>
+          <h2 class="title reveal">Work Experience</h2>
+          <ol class="timeline">
+            <li class="job reveal">
+              <p class="job__years">2025 - Present</p>
+              <h3 class="job__role">Front-End Developer</h3>
+              <p class="job__company">LLC “AWEB”</p>
+              <p class="job__text">
+                Website adaptation and customization based on technical
+                requirements. Working with HTML, CSS, SCSS, and JavaScript,
+                modifying existing code while maintaining project structure.
+                Website analysis and testing, identifying and fixing errors, and
+                performing SEO audits using Screaming Frog. Website restoration
+                and configuration using Archivarix CMS. Working with FTP via
+                FileZilla, editing code in PyCharm Community Edition, and using
+                AI tools to optimize workflows. Ability to quickly understand
+                new projects, independently find solutions, and handle large
+                volumes of repetitive tasks while maintaining attention to
+                detail and quality.
+              </p>
+            </li>
+          </ol>
+          <details class="earlier">
+            <summary>Earlier experience (2014–2025)</summary>
+            <ol class="timeline">
+              <li class="job reveal">
+                <p class="job__years">2022 - present</p>
+                <h3 class="job__role">
+                  Clinical Research Manager (Coordinator)
+                </h3>
+                <p class="job__company">LLC "Medical Center 'Salutem'"</p>
+                <p class="job__text">
+                  Experience in coordinating clinical research: managing
+                  documentation, interacting with patients and stakeholders, and
+                  overseeing procedures and medications according to protocol
+                  and GCP.
                 </p>
               </li>
-              <li>
-                <p class="resume_text">Working with Figma designs</p>
-              </li>
-              <li>
-                <p class="resume_text">Photoshop, Photopea</p>
-              </li>
-              <li>
-                <p class="resume_text">Git and GitHub</p>
-              </li>
-              <li>
-                <p class="resume_text">Screaming Frog SEO Spider</p>
-              </li>
-              <li>
-                <p class="resume_text">FileZilla</p>
-              </li>
-              <li>
-                <p class="resume_text">
-                  Archivarix CMS and website restoration
+              <li class="job reveal">
+                <p class="job__years">2020 - 2022</p>
+                <h3 class="job__role">
+                  Deputy Head of Business Development Department
+                </h3>
+                <p class="job__company">LLC "SINT"</p>
+                <p class="job__text">
+                  Experience in tender procurement: preparing documentation,
+                  participating in auctions, analyzing competitors’ proposals,
+                  and preparing complaints to the Antimonopoly Committee of
+                  Ukraine. Responsible for contract drafting and communication
+                  with clients, contractors, and suppliers.
                 </p>
               </li>
-            </ul>
-          </div>
+              <li class="job reveal">
+                <p class="job__years">2019 - 2020</p>
+                <h3 class="job__role">Client Relations Manager</h3>
+                <p class="job__company">
+                  LLC "Diavestand Comprehensive Solutions"
+                </p>
+                <p class="job__text">
+                  Experience in tender procurement: preparing documentation and
+                  financial proposals, participating in auctions, analyzing
+                  competitors, and drafting contracts. Managed communication
+                  with clients and suppliers, coordinated product shipments, and
+                  handled primary documentation.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2017 - 2019</p>
+                <h3 class="job__role">Sales Manager</h3>
+                <p class="job__company">LLC "Ukrainian Paper"</p>
+                <p class="job__text">
+                  Preparation of tender documentation and financial proposals,
+                  participation in auctions, and competitor analysis. Drafting
+                  contracts, overseeing product shipments, preparing
+                  documentation, and communicating with clients and suppliers.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2016 - 2017</p>
+                <h3 class="job__role">Advertising Manager</h3>
+                <p class="job__company">LLC "V.M."</p>
+                <p class="job__text">
+                  Analytics and execution of advertising campaigns, organizing
+                  trips for corporate clients, and social media marketing.
+                  Communicated with partners and oversaw advertising materials.
+                </p>
+              </li>
+              <li class="job reveal">
+                <p class="job__years">2014 - 2015</p>
+                <h3 class="job__role">Marketing Specialist</h3>
+                <p class="job__company">LLC "Trading Company 'Rud'"</p>
+                <p class="job__text">
+                  Experience in tender procurement: preparing documentation and
+                  financial proposals, participating in auctions, analyzing
+                  competitors, and drafting contracts. Managed communication
+                  with clients and suppliers, coordinated product shipments, and
+                  handled primary documentation.
+                </p>
+              </li>
+            </ol>
+          </details>
+        </section>
 
-          <div class="resume__info">
-            <h1 class="resume-main__title">LIDIIA<br />ROZHKO</h1>
-            <p class="resume-info__position">
-              HTML Markup Developer, Front-end Developer
-            </p>
-
-            <h3 class="info-decorate-title info-decorate-ed">Education</h3>
-            <ul>
-              <li class="education-text">
-                <h4 class="university-title">
-                  Kyiv National University of Technologies and Design
-                </h4>
-                <p>Marketing<br />2013-2014 (Master's Degree)</p>
-              </li>
-              <li class="education-text">
-                <h4 class="university-title">
-                  Kyiv National University of Technologies and Design
-                </h4>
-                <p>Marketing<br />2009-2013 (Bachelor's Degree)</p>
-              </li>
-            </ul>
-
-            <h3 class="info-decorate-title">Portfolio</h3>
-            <ul>
-              <li>
-                <a
-                  href="https://ai-generator-l0q2.onrender.com/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >AI Theme Generator</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/macb-cr-web/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Polygraph Services</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/lotoplay/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Lotoplay</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/ctrl-team/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >EcoTote</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/resume/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Resume</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/simply-chocolate/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >Simply Chocolate</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/webstudio_ukr/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >WebStudio (Ukrainian site)</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://lidiia-rozhko.github.io/webstudio_en/"
-                  class="portfolio-link"
-                  target="_blank"
-                  >WebStudio (English site)</a
-                >
-              </li>
-            </ul>
-
-            <!-- <h3 class="info-decorate-title">Ключові навички</h3>
-            <ul class="technical-skills">
-              <li class="technical-skills-list">
-                <p>HTML/CSS</p>
-                <img src="./images/skills_summary-78.png" alt="" />
-              </li>
-              <li class="technical-skills-list">
-                <p>Адаптивна верстка</p>
-                <img src="./images/skills_summary-81.png" alt="" />
-              </li>
-            </ul> -->
-
-            <h3 class="info-decorate-title">Work Experience</h3>
-            <ul class="flex-conteiner">
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC “AWEB”<br />Front-End Developer<br />2025 - Present
-                  </h4>
-                  <p class="card-action-title">
-                    Website adaptation and customization based on technical
-                    requirements. Working with HTML, CSS, SCSS, and JavaScript,
-                    modifying existing code while maintaining project structure.
-                    Website analysis and testing, identifying and fixing errors,
-                    and performing SEO audits using Screaming Frog. Website
-                    restoration and configuration using Archivarix CMS. Working
-                    with FTP via FileZilla, editing code in PyCharm Community
-                    Edition, and using AI tools to optimize workflows. Ability
-                    to quickly understand new projects, independently find
-                    solutions, and handle large volumes of repetitive tasks
-                    while maintaining attention to detail and quality.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "Medical Center 'Salutem'"<br />Clinical Research
-                    Manager (Coordinator)<br />2022 - present
-                  </h4>
-                  <p class="card-action-title">
-                    Experience in coordinating clinical research: managing
-                    documentation, interacting with patients and stakeholders,
-                    and overseeing procedures and medications according to
-                    protocol and GCP.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "SINT"<br />Deputy Head of Business Development
-                    Department<br />2020 - 2022
-                  </h4>
-                  <p class="card-action-title">
-                    Experience in tender procurement: preparing documentation,
-                    participating in auctions, analyzing competitors’ proposals,
-                    and preparing complaints to the Antimonopoly Committee of
-                    Ukraine. Responsible for contract drafting and communication
-                    with clients, contractors, and suppliers.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "Diavestand Comprehensive Solutions"<br />Client
-                    Relations Manager<br />2019 - 2020
-                  </h4>
-                  <p class="card-action-title">
-                    Experience in tender procurement: preparing documentation
-                    and financial proposals, participating in auctions,
-                    analyzing competitors, and drafting contracts. Managed
-                    communication with clients and suppliers, coordinated
-                    product shipments, and handled primary documentation.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "Ukrainian Paper"<br />Sales Manager<br />2017 - 2019
-                  </h4>
-                  <p class="card-action-title">
-                    Preparation of tender documentation and financial proposals,
-                    participation in auctions, and competitor analysis. Drafting
-                    contracts, overseeing product shipments, preparing
-                    documentation, and communicating with clients and suppliers.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "V.M."<br />Advertising Manager<br />2016 - 2017
-                  </h4>
-                  <p class="card-action-title">
-                    Analytics and execution of advertising campaigns, organizing
-                    trips for corporate clients, and social media marketing.
-                    Communicated with partners and oversaw advertising
-                    materials.
-                  </p>
-                </div>
-              </li>
-              <li class="flex-element card">
-                <div class="card-img">
-                  <h4 class="experience-title">
-                    LLC "Trading Company 'Rud'"<br />Marketing Specialist<br />2014
-                    - 2015
-                  </h4>
-                  <p class="card-action-title">
-                    Experience in tender procurement: preparing documentation
-                    and financial proposals, participating in auctions,
-                    analyzing competitors, and drafting contracts. Managed
-                    communication with clients and suppliers, coordinated
-                    product shipments, and handled primary documentation.
-                  </p>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </main>
+        <section>
+          <h2 class="title reveal">Education</h2>
+          <ul class="edu-list">
+            <li class="edu reveal">
+              <p class="job__years">2013-2014 (Master's Degree)</p>
+              <h3>Kyiv National University of Technologies and Design</h3>
+              <p>Marketing</p>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <a class="to-top" href="#" aria-label="Back to top">↑</a>
   </body>
 </html>
