@@ -369,6 +369,19 @@ section {
   font-size: 15px;
 }
 
+.job__link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  border-bottom: 2px solid var(--cyan);
+  transition: color 0.25s;
+}
+.job__link:hover {
+  color: var(--navy);
+}
+
 .earlier summary {
   cursor: pointer;
   width: fit-content;
@@ -668,5 +681,10 @@ section {
   }
   .job__text {
     font-size: 11px;
+  }
+  .job__link::after {
+    content: ": " attr(href);
+    font-size: 9px;
+    word-break: break-all;
   }
 }
